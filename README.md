@@ -27,7 +27,7 @@
 
 ## ✨ About
 
-**eKart** is a full-featured online shopping experience built with **React** and **Vite**. Customers can browse products, filter by category/brand/price, add items to a persistent cart, and explore a polished UI with **3D hover effects**, glass panels, and flip cards. Admins get a dashboard to add, update, and delete products.
+**eKart** is a full-featured online shopping experience built with **React** and **Vite**. Customers can browse products, filter by category/brand/price, add items to a persistent cart, and explore a polished UI with **3D hover effects**, glass panels, and flip cards.
 
 > 🔗 **API:** Data is served via [MockAPI](https://mockapi.io/) — no local database setup required.
 
